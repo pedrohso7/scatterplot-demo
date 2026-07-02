@@ -12,16 +12,23 @@ Para rodar este projeto, você precisa ter o [Node.js](https://nodejs.org/) inst
 
 Siga os passos abaixo para iniciar o projeto na sua máquina:
 
-1. **Abra o terminal** na pasta raiz deste projeto (`scatterplot-demo`).
-2. **Instale as dependências** executando o comando:
+1. **Clone o repositório** para a sua máquina:
+   ```bash
+   git clone https://github.com/pedrohso7/scatterplot-demo.git
+   ```
+2. **Abra o terminal** na pasta raiz deste projeto:
+   ```bash
+   cd scatterplot-demo
+   ```
+3. **Instale as dependências** executando o comando:
    ```bash
    npm install
    ```
-3. **Inicie o servidor de desenvolvimento** executando:
+4. **Inicie o servidor de desenvolvimento** executando:
    ```bash
    npm run dev
    ```
-4. **Acesse a aplicação**: O terminal mostrará um link (geralmente `http://localhost:5173`). Clique no link ou copie e cole no seu navegador.
+5. **Acesse a aplicação**: O terminal mostrará um link (geralmente `http://localhost:5173`). Clique no link ou copie e cole no seu navegador.
 
 ## Estrutura do Projeto
 
